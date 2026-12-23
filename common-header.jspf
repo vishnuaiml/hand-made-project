@@ -1,0 +1,7 @@
+<header class="site-header">
+  <a class="brand" href="home.jsp">
+    <img src="${pageContext.request.contextPath}/hellologo.jpg" alt="Hello Mobile logo">
+    <span class="brand-copy"><strong>HELLO MOBILE</strong><span>Mobiles &amp; Laptops</span></span>
+  </a>
+  <a class="header-link" href="home.jsp">Home</a>
+</header>
