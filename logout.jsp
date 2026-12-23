@@ -4,7 +4,6 @@
 session.invalidate();
 response.sendRedirect("home.jsp");
 %>
-    
 <!DOCTYPE html>
 <html>
 <head>
@@ -20,8 +19,5 @@ response.sendRedirect("home.jsp");
   </a>
   <a class="header-link" href="home.jsp">Home</a>
 </header>
-
-
-
 </body>
 </html>
